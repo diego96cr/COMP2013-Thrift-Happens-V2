@@ -86,7 +86,9 @@ export default function FormComponent({
           onChange={handleOnChange}
           required
         ></textarea>
+        <br />
         <label htmlFor="size">Size: </label>
+
         <select
           name="size"
           id="size"

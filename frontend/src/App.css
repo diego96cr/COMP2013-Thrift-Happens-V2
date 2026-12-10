@@ -182,7 +182,9 @@
     border-right-color: var(--border);
   }
 }
-
+img {
+  border-radius: 12px;
+}
 .ItemCard {
   display: flex;
   flex-direction: column;
@@ -251,5 +253,12 @@
 .NavBar {
   display: flex;
   padding: 10px;
-  justify-content: center;
+  justify-content: space-evenly;
+}
+
+.Profile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: min-content;
 }
